@@ -1,0 +1,32 @@
+{
+  "name": "asian-food",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "client",
+    "server",
+    "types"
+  ],
+  "scripts": {
+    "dev:client": "npm run dev -w client",
+    "dev:server": "npm run dev -w server",
+    "dev": "npm run dev:client & npm run dev:server",
+    "build:client": "npm run build -w client",
+    "build:server": "npm run build -w server",
+    "build": "npm run build:client && npm run build:server",
+    "test": "npm test -w server",
+    "lint": "npm run lint -w client && npm run lint -w server"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Bangyugi/asian-food.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Bangyugi/asian-food/issues"
+  },
+  "homepage": "https://github.com/Bangyugi/asian-food#readme",
+  "description": "Asian Food ordering application"
+}
